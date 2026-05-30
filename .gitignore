@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints & local runtime files
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.local/
+.ipython/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+active_env/
+*.venv/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+# Operating System junk
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# MS Office / Excel Temporary Lock Files (created when excel files are open)
+~$*
+~$new_data.xlsx
